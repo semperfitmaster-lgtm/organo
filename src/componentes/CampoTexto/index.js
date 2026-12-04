@@ -2,8 +2,6 @@ import './CampoTexto.css'
 
 const CampoTexto = (props) => {
 
-    const palceholdermodificado= `${props.placeholder}...`
-   
     const aoDigitado = (evento) => {
         props.aoAlterado(evento.target.value)
     }   
